@@ -1273,3 +1273,4 @@ timestamp_paris,date,jour,heure,type_jour,pourcentage,statut
 2026-12-04 21:07,2026-12-04,vendredi,21:07,semaine,55,ok
 2026-12-04 21:37,2026-12-04,vendredi,21:37,semaine,43,ok
 2026-12-04 22:07,2026-12-04,vendredi,22:07,semaine,30,ok
+2026-12-05 10:37,2026-12-05,samedi,10:37,week-end,20,ok
